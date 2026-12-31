@@ -40,7 +40,7 @@
     </scm>
 
     <properties>
-        <jackrabbit.version>2.20.16</jackrabbit.version>
+        <jackrabbit.version>2.22.2</jackrabbit.version>
         <!-- by default Slow tests are excluded - use -PincludeSlowTests to include them -->
         <sling.excluded.surefire.groups>org.apache.sling.commons.testing.junit.categories.Slow</sling.excluded.surefire.groups>
         <surefireMemory>-Xmx2048m</surefireMemory>
